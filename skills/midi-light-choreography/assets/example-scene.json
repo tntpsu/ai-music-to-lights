@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "name": "Example garden: two trees and a bush",
+  "fps": 25,
+  "geometry": {
+    "units": "meters",
+    "view": "front",
+    "estimated": true
+  },
+  "controllers": [
+    {
+      "id": "c1",
+      "configured_pixels": 20,
+      "outputs": [
+        {
+          "id": "1",
+          "start": 0,
+          "count": 8
+        },
+        {
+          "id": "2",
+          "start": 8,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "configured_pixels": 8,
+      "outputs": [
+        {
+          "id": "1",
+          "start": 0,
+          "count": 8
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "left-tree",
+      "kind": "tree",
+      "groups": [
+        "tall"
+      ],
+      "pixels": [
+        {
+          "controller": "c1",
+          "index": 0,
+          "position": [
+            -1.6,
+            0.0,
+            1.8
+          ],
+          "path_u": 0.0,
+          "height_u": 1.0
+        },
+        {
+          "controller": "c1",
+          "index": 1,
+          "position": [
+            -2.0763,
+            0.3343,
+            1.5429
+          ],
+          "path_u": 0.14285714285714285,
+          "height_u": 0.8571428571428572
+        },
+        {
+          "controller": "c1",
+          "index": 2,
+          "position": [
+            -2.2574,
+            -0.124,
+            1.2857
+          ],
+          "path_u": 0.2857142857142857,
+          "height_u": 0.7142857142857143
+        },
+        {
+          "controller": "c1",
+          "index": 3,
+          "position": [
+            -1.8575,
+            -0.1787,
+            1.0286
+          ],
+          "path_u": 0.42857142857142855,
+          "height_u": 0.5714285714285714
+        },
+        {
+          "controller": "c1",
+          "index": 4,
+          "position": [
+            -1.8931,
+            0.134,
+            0.7714
+          ],
+          "path_u": 0.5714285714285714,
+          "height_u": 0.4285714285714286
+        },
+        {
+          "controller": "c1",
+          "index": 5,
+          "position": [
+            -2.103,
+            0.0496,
+            0.5143
+          ],
+          "path_u": 0.7142857142857143,
+          "height_u": 0.2857142857142857
+        },
+        {
+          "controller": "c1",
+          "index": 6,
+          "position": [
+            -2.0127,
+            -0.0557,
+            0.2571
+          ],
+          "path_u": 0.8571428571428571,
+          "height_u": 0.1428571428571429
+        },
+        {
+          "controller": "c1",
+          "index": 7,
+          "position": [
+            -2.0,
+            -0.0,
+            0.0
+          ],
+          "path_u": 1.0,
+          "height_u": 0.0
+        }
+      ]
+    },
+    {
+      "id": "center-bush",
+      "kind": "bush",
+      "groups": [
+        "low"
+      ],
+      "pixels": [
+        {
+          "controller": "c1",
+          "index": 8,
+          "position": [
+            0.6,
+            0.0,
+            0.3
+          ],
+          "path_u": 0.0,
+          "height_u": 0.7499999999999999
+        },
+        {
+          "controller": "c1",
+          "index": 9,
+          "position": [
+            -0.1335,
+            0.585,
+            0.3975
+          ],
+          "path_u": 0.14285714285714285,
+          "height_u": 0.9937319780454559
+        },
+        {
+          "controller": "c1",
+          "index": 10,
+          "position": [
+            -0.5406,
+            -0.2603,
+            0.2566
+          ],
+          "path_u": 0.2857142857142857,
+          "height_u": 0.6415290652206104
+        },
+        {
+          "controller": "c1",
+          "index": 11,
+          "position": [
+            0.3741,
+            -0.4691,
+            0.2218
+          ],
+          "path_u": 0.42857142857142855,
+          "height_u": 0.5545421293829924
+        },
+        {
+          "controller": "c1",
+          "index": 12,
+          "position": [
+            0.3741,
+            0.4691,
+            0.3782
+          ],
+          "path_u": 0.5714285714285714,
+          "height_u": 0.9454578706170073
+        },
+        {
+          "controller": "c1",
+          "index": 13,
+          "position": [
+            -0.5406,
+            0.2603,
+            0.3434
+          ],
+          "path_u": 0.7142857142857143,
+          "height_u": 0.8584709347793895
+        },
+        {
+          "controller": "c1",
+          "index": 14,
+          "position": [
+            -0.1335,
+            -0.585,
+            0.2025
+          ],
+          "path_u": 0.8571428571428571,
+          "height_u": 0.506268021954544
+        },
+        {
+          "controller": "c1",
+          "index": 15,
+          "position": [
+            0.6,
+            -0.0,
+            0.3
+          ],
+          "path_u": 1.0,
+          "height_u": 0.7499999999999998
+        }
+      ]
+    },
+    {
+      "id": "right-tree",
+      "kind": "tree",
+      "groups": [
+        "tall"
+      ],
+      "pixels": [
+        {
+          "controller": "c2",
+          "index": 0,
+          "position": [
+            2.4,
+            0.0,
+            1.8
+          ],
+          "path_u": 0.0,
+          "height_u": 1.0
+        },
+        {
+          "controller": "c2",
+          "index": 1,
+          "position": [
+            1.9237,
+            0.3343,
+            1.5429
+          ],
+          "path_u": 0.14285714285714285,
+          "height_u": 0.8571428571428572
+        },
+        {
+          "controller": "c2",
+          "index": 2,
+          "position": [
+            1.7426,
+            -0.124,
+            1.2857
+          ],
+          "path_u": 0.2857142857142857,
+          "height_u": 0.7142857142857143
+        },
+        {
+          "controller": "c2",
+          "index": 3,
+          "position": [
+            2.1425,
+            -0.1787,
+            1.0286
+          ],
+          "path_u": 0.42857142857142855,
+          "height_u": 0.5714285714285714
+        },
+        {
+          "controller": "c2",
+          "index": 4,
+          "position": [
+            2.1069,
+            0.134,
+            0.7714
+          ],
+          "path_u": 0.5714285714285714,
+          "height_u": 0.4285714285714286
+        },
+        {
+          "controller": "c2",
+          "index": 5,
+          "position": [
+            1.897,
+            0.0496,
+            0.5143
+          ],
+          "path_u": 0.7142857142857143,
+          "height_u": 0.2857142857142857
+        },
+        {
+          "controller": "c2",
+          "index": 6,
+          "position": [
+            1.9873,
+            -0.0557,
+            0.2571
+          ],
+          "path_u": 0.8571428571428571,
+          "height_u": 0.1428571428571429
+        },
+        {
+          "controller": "c2",
+          "index": 7,
+          "position": [
+            2.0,
+            -0.0,
+            0.0
+          ],
+          "path_u": 1.0,
+          "height_u": 0.0
+        }
+      ]
+    }
+  ],
+  "reserved_pixels": [
+    {
+      "controller": "c1",
+      "start": 16,
+      "count": 4
+    }
+  ]
+}

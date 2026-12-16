@@ -1,0 +1,4 @@
+interface:
+  display_name: "MIDI Light Choreography"
+  short_description: "Design and preview music-led scenes for mapped lights"
+  default_prompt: "Use $midi-light-choreography to choreograph this MIDI for my light scene and render a preview with the recording."

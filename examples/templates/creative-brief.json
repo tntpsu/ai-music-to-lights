@@ -1,0 +1,14 @@
+{
+  "theme": "Winter blue and gold, with a later festive chapter",
+  "preferred_colors": ["blue", "gold", "warm white"],
+  "excluded_colors": [],
+  "section_preferences": [
+    {"section": "A", "palette": ["blue", "gold"], "mood": "curious and spacious"},
+    {"section": "B", "palette": ["red", "green"], "mood": "playful and energetic"}
+  ],
+  "motion_preferences": "Give props changing foreground roles; build gestures across the scene",
+  "recording_excerpt_start_s": 30,
+  "initial_preview_duration_s": 10,
+  "preserve_approved_sections": true,
+  "live_deployment_requested": false
+}

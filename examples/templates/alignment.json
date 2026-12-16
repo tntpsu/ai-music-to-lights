@@ -1,0 +1,8 @@
+{
+  "status": "Invented example anchors: replace with measured events from your own inputs",
+  "anchors": [
+    {"midi_s": 0, "recording_s": 1.2, "evidence": "Replace with a recognizable entrance", "confidence": "unverified"},
+    {"midi_s": 60, "recording_s": 61.4, "evidence": "Replace with a later verified event", "confidence": "unverified"},
+    {"midi_s": 120, "recording_s": 121.7, "evidence": "Replace with a verified event near the end", "confidence": "unverified"}
+  ]
+}
