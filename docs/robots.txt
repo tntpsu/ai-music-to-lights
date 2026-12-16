@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tntpsu.github.io/ai-music-to-lights/sitemap.xml

@@ -2,6 +2,8 @@
 
 Turn music and your lighting layout into a choreographed show.
 
+**[Watch the demo and get started →](https://tntpsu.github.io/ai-music-to-lights/)**
+
 An agent skill for designing a musical light show around the actual scene: trees,
 bushes, stars, arches, and the spaces between them.
 
@@ -12,7 +14,8 @@ Musical phrases guide the colors, motion, and where the audience looks.
 ![An original demo with a spiral tree, a center tree and star, and a bush](examples/original-demo/preview.gif)
 
 *Silent model preview of the included original 16-second example. Its geometry,
-pixel counts, and music are synthetic. [Generate the example with audio](docs/getting-started.md#try-the-offline-example).*
+pixel counts, and music are synthetic. [Watch with music](https://tntpsu.github.io/ai-music-to-lights/#demo)
+or [generate the example locally](docs/getting-started.md#try-the-offline-example).*
 
 ## What is included
 
@@ -32,6 +35,14 @@ automatic wiring discovery, or a guaranteed chorus detector. It can guide those
 integrations; the small example renderer demonstrates one possible approach.
 
 ## Start here
+
+In Codex, paste this request:
+
+```text
+$skill-installer Install the midi-light-choreography skill from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/midi-light-choreography
+```
+
+For a manual installation:
 
 Clone the repository, or download its ZIP from GitHub:
 

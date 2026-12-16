@@ -17,3 +17,6 @@ private/
 *.mp4
 *.heic
 *.HEIC
+!docs/assets/demo.mp4
+output/playwright/
+.playwright-cli/
