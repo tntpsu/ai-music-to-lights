@@ -1,4 +1,6 @@
-# MIDI Light Choreography
+# Music to Lights: AI Light Show Choreography
+
+Turn music and your lighting layout into a choreographed show.
 
 An agent skill for designing a musical light show around the actual scene: trees,
 bushes, stars, arches, and the spaces between them.
@@ -31,7 +33,14 @@ integrations; the small example renderer demonstrates one possible approach.
 
 ## Start here
 
-Clone or download this repository. Python 3.11 or newer is recommended for the
+Clone the repository, or download its ZIP from GitHub:
+
+```sh
+git clone https://github.com/tntpsu/ai-music-to-lights.git
+cd ai-music-to-lights
+```
+
+Python 3.11 or newer is recommended for the
 helpers. To install the skill for your user account:
 
 ```sh
@@ -41,6 +50,7 @@ python3 scripts/install_skill.py
 The installer copies only the skill into `~/.agents/skills` and refuses to replace
 an existing installation. See [installation and example commands](docs/getting-started.md)
 for another destination, dependencies, and troubleshooting.
+The installed skill keeps its name, `midi-light-choreography`.
 
 Then ask Codex:
 

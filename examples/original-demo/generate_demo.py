@@ -199,7 +199,7 @@ def render_frame(scene, frame, number):
     font = ImageFont.load_default(size=22)
     small = ImageFont.load_default(size=16)
     t = number / FPS
-    draw.text((24, 18), 'MIDI Light Choreography', font=font, fill='#dce8ff')
+    draw.text((24, 18), 'Music to Lights - AI Choreography', font=font, fill='#dce8ff')
     title = 'A  /  blue + gold' if t < 8 else 'B  /  red + green'
     draw.text((24, 49), 'Original exercise  |  ' + title, font=small, fill='#8599bd')
     draw.text((716, 24), f'{t:04.1f}s', font=small, fill='#dce8ff')
