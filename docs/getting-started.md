@@ -76,9 +76,73 @@ twelve-pixel star. Those numbers describe only this teaching example.
 
 ## Bring your own scene and music
 
+### Get the recording, then find a MIDI
+
+The recording is what the audience hears. The MIDI describes notes and parts
+that help us design the lights; buying the recording does not normally include
+a MIDI.
+
+1. **Choose the exact recording.** Note the artist, album, and version. Studio,
+   live, cover, edited, and remastered versions can have different entrances,
+   arrangements, and durations.
+2. **Get a local audio file.** Use a recording you already have permission to use,
+   or buy a downloadable copy from a music store. For example, Apple's
+   [iTunes Store on Mac](https://support.apple.com/guide/music/mus14076f9d/mac)
+   supports buying and downloading music. Supply a normal audio file the
+   renderer can decode, such as MP3, M4A, WAV, or FLAC. A streaming link or an
+   offline subscription download inside an app is not necessarily an accessible
+   audio file. Confirm the file actually opens in your workflow.
+3. **Search for a MIDI arrangement of that song.** Ask the agent to help search,
+   or look on sources such as [Songparts](https://songparts.com/),
+   [MuseScore](https://musescore.com/), and
+   [Online Sequencer](https://onlinesequencer.net/). Check the actual download
+   options and terms; access can vary by arrangement and may require an account
+   or payment. A sheet-music PDF, an audio preview, or a ready-made lighting
+   sequence is not a MIDI. Download a `.mid` or `.midi` file.
+4. **Inspect the candidate before designing the show.** Parse it, check for
+   warnings, and inspect its duration, tempo map, tracks, melody, and major
+   entrances. Separate piano, guitar, bass, strings, and percussion parts can
+   supply more musical detail than a reduced piano arrangement. A reduced
+   arrangement can still help, but its missing voices must not be presented as
+   known events from the recording.
+5. **Match the MIDI to the recording.** Compare recognizable notes and phrase
+   entrances near the beginning, middle, and end. Similar titles and durations
+   are only a first check; the MIDI may use a different arrangement or tempo.
+   Establish the recording alignment before rendering a short model preview.
+
+For example, a [Wizards in Winter arrangement on Songparts](https://songparts.com/songs/trans-siberian-orchestra/wizards-in-winter/by4UKuHBlQcGJFez/play)
+offered **Download → MIDI** when checked on December 17, 2026. The downloaded
+file parsed as 15 musical tracks plus a conductor track, 7,893 notes, and about
+3:03, without parser warnings. This is a third-party arrangement, not a verified
+transcription of every recorded part; its match to your chosen audio still needs
+checking. The recording is a separate input.
+
+You can ask:
+
+```text
+I want to use [song] by [artist], the [album/version] recording.
+Help me find a downloadable recording and a suitable MIDI arrangement.
+Check the actual MIDI file and compare it with my audio before creating the
+preview. Tell me if an input needs a purchase or sign-in; do not substitute a
+different performance without explaining the effect on the show.
+```
+
+If a suitable MIDI cannot be found, the next options are another arrangement,
+a score you can export to MIDI, or transcription from audio. These require
+inspection and may lose musical detail; this repository does not include a
+guaranteed audio-to-MIDI converter. Report that limitation before treating
+estimated notes as verified.
+
+### Organize the inputs
+
 Keep personal inputs in an ignored `local/` directory. Supply a recording you can
 use, a MIDI, a drawing or measured scene map, known wiring, and any approved
 previous version. Start with a short passage.
+
+Record the audio version, MIDI source page/arranger, and file hashes with the
+private project. Keep downloaded commercial recordings and third-party MIDI out
+of public commits unless you have redistribution rights. The repository's MIT
+license covers its original package, not downloaded songs or arrangements.
 
 The [portable scene contract](../skills/midi-light-choreography/references/scene-contract.md)
 describes the JSON format. Its small [starter scene](../skills/midi-light-choreography/assets/example-scene.json)

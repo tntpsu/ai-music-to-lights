@@ -1,5 +1,26 @@
 # Musical direction and recording alignment
 
+## Obtain usable music inputs
+
+When the recording or MIDI is missing, help search before asking the user to
+find everything themselves. Establish artist, album, and studio/live/cover/edit
+version. A purchased downloadable recording and a MIDI arrangement are separate
+inputs; a purchase does not usually supply both. The renderer needs a decodable
+local audio file. A streaming URL or app-managed subscription download may not
+provide one. Let the user know about a required purchase or sign-in without
+silently substituting a different performance.
+
+Look for a suitable MIDI through the source's normal download/export options.
+Distinguish an actual MIDI from a sheet PDF, audio preview, or lighting sequence.
+Parse downloaded candidates, inspect warnings, note coverage, tracks, full tempo
+maps, and duration, then compare recognizable events with the chosen recording.
+Separate instrumental parts are useful; reduced arrangements can omit voices.
+Neither a similar duration nor a successful parse establishes musical fidelity.
+Retain source/version information and hashes with the private project. Do not
+redistribute third-party music or arrangements as part of the public package
+without the applicable rights. Audio transcription or score conversion is a
+fallback requiring verification, not an assumed capability of the input helpers.
+
 ## Recover musical intent
 
 Build a phrase map before selecting effects. Useful evidence includes a lead

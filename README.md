@@ -67,6 +67,11 @@ skill with `python3 scripts/install_skill.py --skill light-show-review`.
 See [installation and example commands](docs/getting-started.md) for another
 destination, dependencies, and troubleshooting. Each skill can be used on its own.
 
+First obtain the exact recording as a usable audio file, then find and inspect a
+MIDI arrangement. The [recording and MIDI guide](docs/getting-started.md#get-the-recording-then-find-a-midi)
+explains buying/downloading the audio, searching for MIDI, and checking that they
+match. You can ask the agent to help find both inputs.
+
 Then ask Codex:
 
 ```text

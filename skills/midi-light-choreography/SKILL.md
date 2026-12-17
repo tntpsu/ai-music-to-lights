@@ -21,6 +21,10 @@ the user asks for a revision.
   performance and preview its sound, use that recording too. Track names,
   programs, and note lengths are evidence about the score, not guarantees about
   the recording's instrumentation or audible releases.
+- If music inputs are missing, help locate the exact recording version and a
+  suitable MIDI arrangement. Read the acquisition notes in
+  [musical-direction.md](references/musical-direction.md). Inspect an actual
+  candidate file before claiming it is usable; a listing alone is not validation.
 - Use the existing scene format if it is adequate. For a new addressable-pixel
   scene, read [scene-contract.md](references/scene-contract.md); the example and
   validator provide a portable starting point. Other fixture types can use an
