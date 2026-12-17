@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Music to Lights — AI Light Show Choreography</title>
-  <meta name="description" content="Design a light show around your music and your scene. An open-source Codex skill for MIDI-led choreography, color themes, and model previews.">
+  <meta name="description" content="Design a light show around your music and your scene. Open-source Codex skills for MIDI-led choreography, model previews, and reviewing musical handoffs.">
   <meta name="theme-color" content="#f6f4ee">
   <link rel="canonical" href="https://tntpsu.github.io/ai-music-to-lights/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Your music. Your lights. Your show.">
-  <meta property="og:description" content="An open-source AI skill for designing music-synchronized light shows. Watch the demo, install in Codex, and start with your own scene.">
+  <meta property="og:description" content="Open-source AI skills for designing and reviewing music-synchronized light shows. Watch the demo, install in Codex, and start with your own scene.">
   <meta property="og:url" content="https://tntpsu.github.io/ai-music-to-lights/">
   <meta property="og:image" content="https://tntpsu.github.io/ai-music-to-lights/assets/social-card.png">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"AI Music to Lights","description":"An open-source Codex skill for designing music-synchronized light shows from MIDI, a recording, and a mapped scene.","url":"https://tntpsu.github.io/ai-music-to-lights/","codeRepository":"https://github.com/tntpsu/ai-music-to-lights","license":"https://opensource.org/license/mit","programmingLanguage":"Python"}
+  {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"AI Music to Lights","description":"Open-source Codex skills for designing and reviewing music-synchronized light shows from MIDI, a recording, and a mapped scene.","url":"https://tntpsu.github.io/ai-music-to-lights/","codeRepository":"https://github.com/tntpsu/ai-music-to-lights","license":"https://opensource.org/license/mit","programmingLanguage":"Python"}
   </script>
 </head>
 <body>
@@ -44,7 +44,7 @@
         <h1 id="hero-heading">Your music.<br>Your lights.<br><em>Your show.</em></h1>
         <p class="hero-description">Design a light show around the music you love and the scene you have. Shape it with AI, watch it in a model, and refine it one phrase at a time.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#get-started">Get the skill <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#get-started">Get the skills <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#demo">Watch the demo <span aria-hidden="true">↓</span></a>
         </div>
         <p class="hero-note">For Codex · Bring a MIDI, a recording, and your light layout.</p>
@@ -72,11 +72,12 @@
 
     <section class="workflow-section" id="how-it-works">
       <div class="shell workflow-grid">
-        <div><p class="eyebrow">From a song to a scene</p><h2 class="section-title">Make the show<br><em>your own.</em></h2><p class="section-intro">An agent skill and creative workflow, used inside Codex. You direct the show; the agent helps plan, build, and revise it.</p></div>
+        <div><p class="eyebrow">From a song to a scene</p><h2 class="section-title">Make the show<br><em>your own.</em></h2><p class="section-intro">Two complementary skills, used inside Codex. You direct the show; the agent helps compose it, then review and repair discontinuities.</p></div>
         <ol class="steps">
           <li><span class="step-number">1</span><div><h3>Bring the music.</h3><p>MIDI supplies score events. Your recording supplies the performance the audience will hear.</p></div></li>
           <li><span class="step-number">2</span><div><h3>Map the lights.</h3><p>Supply a sketch or scene map, pixel counts, and known wiring. Estimated geometry stays labeled as an estimate.</p></div></li>
           <li><span class="step-number">3</span><div><h3>Give it direction.</h3><p>Name your colors, mood, and motion preferences. Preview a short passage, then expand the accepted ideas.</p></div></li>
+          <li><span class="step-number">4</span><div><h3>Review the handoffs.</h3><p>Check the completed show for early transitions and lost held notes. Request scoped repairs in a new preview while preserving intentional overlaps. <a href="https://github.com/tntpsu/ai-music-to-lights/blob/main/docs/reviewing-shows.md">Review guide ↗</a></p></div></li>
         </ol>
       </div>
     </section>
@@ -85,9 +86,10 @@
       <div class="start-heading"><div><p class="eyebrow">Try it in your workspace</p><h2 class="section-title">Start with a conversation.</h2></div><a class="text-link" href="https://github.com/tntpsu/ai-music-to-lights/blob/main/docs/getting-started.md">Full setup guide <span aria-hidden="true">↗</span></a></div>
       <div class="install-grid">
         <article class="install-card">
-          <div class="card-heading"><span class="small-label">First, install the skill</span><button class="copy-button" type="button" data-copy="install-prompt">Copy for Codex</button></div>
-          <pre id="install-prompt">$skill-installer Install the midi-light-choreography skill from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/midi-light-choreography</pre>
-          <p>Paste this into Codex and follow its installation instructions. The installed skill is named <code>midi-light-choreography</code>.</p>
+          <div class="card-heading"><span class="small-label">First, install the skills</span><button class="copy-button" type="button" data-copy="install-prompt">Copy for Codex</button></div>
+          <pre id="install-prompt">$skill-installer Install the midi-light-choreography skill from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/midi-light-choreography
+Also install light-show-review from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/light-show-review</pre>
+          <p>Paste this into Codex and follow its installation instructions. The skills are named <code>midi-light-choreography</code> and <code>light-show-review</code>.</p>
         </article>
         <article class="install-card">
           <div class="card-heading"><span class="small-label">Then, make something yours</span><button class="copy-button" type="button" data-copy="creative-prompt">Copy prompt</button></div>
@@ -95,7 +97,7 @@
           <p>Add your files and describe your scene. The <a href="https://github.com/tntpsu/ai-music-to-lights/blob/main/docs/getting-started.md#try-the-offline-example">offline example</a> also runs without hardware.</p>
         </article>
       </div>
-      <p class="scope-note">This is an AI skill with analysis tools and an example renderer. Production playback and export need an adapter for your setup; the repository explains the boundaries.</p>
+      <p class="scope-note">These are AI skills with analysis tools and an example renderer. Production playback and export need an adapter for your setup; the repository explains the boundaries.</p>
       <noscript><p>The prompts above can be selected and copied manually. The demo's native video controls work without JavaScript.</p></noscript>
     </section>
 
@@ -114,7 +116,7 @@
     </section>
   </main>
 
-  <footer class="site-footer shell"><span>music → lights <span class="footer-credit">by tntpsu</span></span><div><a href="https://github.com/tntpsu/ai-music-to-lights/blob/main/LICENSE">MIT license</a><a href="https://github.com/tntpsu/ai-music-to-lights/issues">Feedback &amp; ideas <span aria-hidden="true">↗</span></a></div></footer>
+  <footer class="site-footer shell"><span>music → lights <span class="footer-credit">by tntpsu</span></span><div><a href="https://github.com/tntpsu/ai-music-to-lights/blob/main/LICENSE">MIT license</a><a href="https://github.com/tntpsu/ai-music-to-lights/blob/main/CONTRIBUTING.md">Contribute</a><a href="https://github.com/tntpsu/ai-music-to-lights/issues">Feedback &amp; ideas <span aria-hidden="true">↗</span></a></div></footer>
   <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
 </body>
 </html>

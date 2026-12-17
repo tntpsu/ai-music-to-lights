@@ -1,0 +1,13 @@
+{
+  "clock": "preview",
+  "fps": 25,
+  "notes": [
+    {"id": "held-lead", "start_s": 1.6, "end_s": 2.32},
+    {"id": "incoming-piano", "start_s": 2.0, "end_s": 2.12},
+    {"id": "next-lead", "start_s": 2.8, "end_s": 3.04}
+  ],
+  "boundaries": [
+    {"label": "Foreground handoff", "at_s": 2.0},
+    {"label": "Next lead attack", "at_s": 2.8}
+  ]
+}

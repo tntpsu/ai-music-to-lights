@@ -4,8 +4,8 @@ Turn music and your lighting layout into a choreographed show.
 
 **[Watch the demo and get started →](https://tntpsu.github.io/ai-music-to-lights/)**
 
-An agent skill for designing a musical light show around the actual scene: trees,
-bushes, stars, arches, and the spaces between them.
+Two agent skills for designing and reviewing a musical light show around the
+actual scene: trees, bushes, stars, arches, and the spaces between them.
 
 Give the agent a MIDI, the recording you will play, a map of the lights, and your
 creative preferences. Work in short previews, then expand the ideas you like.
@@ -21,14 +21,16 @@ or [generate the example locally](docs/getting-started.md#try-the-offline-exampl
 
 - The [Codex skill](skills/midi-light-choreography/SKILL.md), with guidance for
   musical phrasing, recurring sections, palettes, and changing visual roles.
+- A [review-and-repair skill](skills/light-show-review/SKILL.md) for timing,
+  held-note handoffs, visual discontinuities, and scoped corrections.
 - Helpers for MIDI analysis, scene validation, and explicit MIDI-to-recording
-  timing anchors.
+  timing anchors, plus a score-side scanner for notes crossing handoffs.
 - An original offline example that generates MIDI, audio, a scene, a cue plan,
   RGB frames, and a model preview from those same frames.
 - [A parts list with purchase sources](docs/parts.md), a [setup guide](docs/setup.md),
   and [lessons from the reference build](docs/reference-build.md).
 
-The skill provides a creative workflow and analysis tools. A coding agent or
+The skills provide creative/review workflows and analysis tools. A coding agent or
 sequencer still authors the choreography and connects it to a renderer/exporter.
 This repository does not include a production player, an xLights/FPP exporter,
 automatic wiring discovery, or a guaranteed chorus detector. It can guide those
@@ -40,6 +42,7 @@ In Codex, paste this request:
 
 ```text
 $skill-installer Install the midi-light-choreography skill from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/midi-light-choreography
+Also install light-show-review from https://github.com/tntpsu/ai-music-to-lights/tree/main/skills/light-show-review
 ```
 
 For a manual installation:
@@ -52,16 +55,17 @@ cd ai-music-to-lights
 ```
 
 Python 3.11 or newer is recommended for the
-helpers. To install the skill for your user account:
+helpers. To install both skills for your user account:
 
 ```sh
 python3 scripts/install_skill.py
 ```
 
-The installer copies only the skill into `~/.agents/skills` and refuses to replace
-an existing installation. See [installation and example commands](docs/getting-started.md)
-for another destination, dependencies, and troubleshooting.
-The installed skill keeps its name, `midi-light-choreography`.
+The installer copies the skills into `~/.agents/skills` and refuses to replace
+existing installations. Already have the choreography skill? Add the new review
+skill with `python3 scripts/install_skill.py --skill light-show-review`.
+See [installation and example commands](docs/getting-started.md) for another
+destination, dependencies, and troubleshooting. Each skill can be used on its own.
 
 Then ask Codex:
 
@@ -81,6 +85,19 @@ audio, develop the musical ideas, and change palette at the next supported phras
 entrance. Show me the full preview and a separate clip of the new section.
 ```
 
+Then run a focused second pass:
+
+```text
+Use $light-show-review to check the full preview for early transitions,
+lost held notes, sudden resets, and timing drift. Repair confirmed defects in a
+new preview, preserve intentional overlaps and approved choreography, and verify
+that everything outside the repair intervals remains unchanged.
+```
+
+“Review” alone reports findings without editing the approved show. “Review and
+repair” creates a corrected revision and checks it. See the
+[review guide](docs/reviewing-shows.md) for evidence, examples, and limitations.
+
 ## How a show is developed
 
 1. Map each light to both its physical position and controller address.
@@ -89,7 +106,8 @@ entrance. Show me the full preview and a separate clip of the new section.
 3. Identify phrases and repetitions, then plan foreground props, motifs,
    palettes, transitions, and releases.
 4. Compile the choreography to light frames and render those frames in the model.
-5. Review with the recording, preserve approved sections, and expand.
+5. Review with the recording, preserve approved sections, and expand. Use the
+   review skill after extensions and over the finished show to find discontinuities.
 6. Export through an appropriate playback adapter when live deployment is requested.
 
 Color preferences are part of the brief. Repeated sections can return to a
@@ -116,12 +134,15 @@ RGB pixels; other fixture types need an explicit adapter.
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python skills/midi-light-choreography/scripts/test_helpers.py
+.venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python examples/original-demo/generate_demo.py
 ```
 
 The example writes to `build/demo/` and never contacts hardware. It checks its
 routing, reserved black addresses, frame lengths, and audio duration. See
 [contributing](CONTRIBUTING.md) for useful improvements and validation expectations.
+No extra AI skills are required to contribute. Git, Python, and Markdown cover
+the core workflow; Codex's skill-creation guidance is optional for skill authors.
 
 Code, documentation, and the original generated example are offered under the
 [MIT license](LICENSE). Music, MIDI arrangements, product photos, and firmware

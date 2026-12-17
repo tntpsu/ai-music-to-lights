@@ -1,0 +1,4 @@
+interface:
+  display_name: "Light Show Review"
+  short_description: "Audit and repair musical handoffs in light shows"
+  default_prompt: "Use $light-show-review to review this show's timing and continuity, repair confirmed defects in a new preview, and preserve approved choreography."

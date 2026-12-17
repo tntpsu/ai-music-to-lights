@@ -1,6 +1,6 @@
 ---
 name: midi-light-choreography
-description: Design, preview, or audit a music-synchronized light show from a MIDI and a mapped scene of pixels or lighting fixtures. Use for musical phrasing, verse/chorus structure, color themes, prop orchestration, recording alignment, model previews, and sequence revisions; deploy only within the user's requested scope.
+description: Design and preview a music-synchronized light show from a MIDI and a mapped scene of pixels or lighting fixtures. Use for musical phrasing, verse/chorus structure, color themes, prop orchestration, recording alignment, model previews, and sequence revisions; deploy only within the user's requested scope.
 ---
 
 # MIDI Light Choreography
@@ -91,6 +91,12 @@ Check real exported frames at boundaries, note attacks, releases, sparse props,
 and the repeat. Future-note interpolation can create unintended anticipation;
 background painting can erase an intended accent. Distinguish those observable
 behaviors from deliberate artistic overlap or anticipation.
+
+After an extension, inspect the join and any affected releases. For a requested
+whole-show continuity audit or review-and-repair pass, use `$light-show-review`
+when installed. It provides a focused second pass over completed output. Retain
+the checks here when that companion is unavailable; it is not a dependency for
+designing a show.
 
 When showing results, explain the musical idea and changed behavior, provide the
 preview, and state relevant uncertainty. If direct listening or viewing is

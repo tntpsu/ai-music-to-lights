@@ -1,6 +1,6 @@
 # Getting started
 
-## Install the skill
+## Install the skills
 
 Use a local checkout of this repository and run:
 
@@ -8,12 +8,13 @@ Use a local checkout of this repository and run:
 python3 scripts/install_skill.py
 ```
 
-This copies `skills/midi-light-choreography/` to
-`~/.agents/skills/midi-light-choreography/`. That is the user-level location in the
+This copies both `skills/midi-light-choreography/` and `skills/light-show-review/`
+to folders with the same names under `~/.agents/skills/`. That is the user-level
+location in the
 [Codex skills documentation](https://learn.chatgpt.com/docs/build-skills), checked
 December 16, 2026. Restart Codex if the skill does not appear.
 
-You can also copy the skill folder yourself. For a different installation root:
+You can also copy either skill folder yourself. For a different installation root:
 
 ```sh
 python3 scripts/install_skill.py --directory /path/to/your/skills
@@ -23,8 +24,18 @@ Some older environments use `~/.codex/skills`. Select that location only if your
 client uses it. The installer refuses an existing destination, so review and
 back up your installed version before replacing it manually.
 
-Installing the skill does not install Python packages, firmware, or a player.
-The skill's creative guidance can be used without running its helpers.
+To add only the review skill to an existing choreography installation:
+
+```sh
+python3 scripts/install_skill.py --skill light-show-review
+```
+
+Use `--skill midi-light-choreography` for the authoring skill alone. The installer
+checks all selected destinations before copying. Installing one skill does not
+require the other; the review skill can inspect a show from an existing renderer.
+
+Installing the skills does not install Python packages, firmware, or a player.
+Their guidance can be used without running the helpers.
 
 ## Try the offline example
 
@@ -99,6 +110,22 @@ major palette changes, and the handoff between sections.
 When extending a version you like, ask for exact comparison of preserved frames
 and audio samples. Then inspect the join and the new section. A valid MIDI map
 alone does not prove the sequence follows the audible performance.
+
+For a dedicated second pass, use `$light-show-review` after an extension or over
+the completed show. Ask for a review to get findings, or explicitly request
+repairs to create a corrected version and recheck the changed output:
+
+```text
+Use $light-show-review on the full preview, MIDI, recording, and compiled frames.
+Check major transitions and held-note releases, including the joins between
+extensions. Repair confirmed discontinuities in a new preview. Preserve the
+accepted colors, intentional overlaps, scene, and soundtrack. Show the findings
+and before/after evidence; keep live playback unchanged.
+```
+
+The [review guide](reviewing-shows.md) explains the workflow and its small
+crossing-note helper. The helper uses only Python's standard library and supplies
+candidates to inspect; it does not automatically judge or rewrite choreography.
 
 For live playback, continue with [setup](setup.md). The generated `frames.rgb`
 is a documented example buffer, not a file you can directly upload to WLED or FPP.
