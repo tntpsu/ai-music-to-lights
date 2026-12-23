@@ -72,6 +72,13 @@ through repetitions with changes in direction, pairing, coverage, or intensity.
 Specific palettes, spirals, candy canes, pulse lengths, and brightness values
 from a previous show are preferences to reuse when relevant, not universal rules.
 
+For a wide or spread-out scene, offer the optional **large-yard** motion profile.
+Read [large-yard-motion.md](references/large-yard-motion.md) when requested or
+when the audience cannot comfortably follow independent activity across the
+scene. It combines rhythmic whole-prop groups, object sweeps and a detailed
+centerpiece. Preserve the song's energy; spatial clarity does not require slowing
+every gesture. Treat this as a creative option, not a default for every scene.
+
 ## Compile, preview, and revise
 
 Use an existing renderer/player/exporter where practical. Compile one timeline

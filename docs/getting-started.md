@@ -165,6 +165,28 @@ what you want the audience to feel. Useful preferences include colors to favor
 or exclude, how prominent the center prop should be, motion you dislike, and
 whether transitions should be sharp or gentle.
 
+### Choose motion for a spread-out yard
+
+The optional [large-yard profile](../skills/midi-light-choreography/references/large-yard-motion.md)
+uses coordinated whole-object groups and sweeps while a centerpiece can keep
+faster musical detail. It aims for clarity across distant props while preserving
+the song's energy. It is a creative option; it does not change colors, install a
+player or activate hardware. Copy the [planning brief](../skills/midi-light-choreography/assets/large-yard-brief.json)
+or ask:
+
+```text
+Use the large-yard motion profile for my mapped scene. Start with 30 seconds.
+Let broad groups answer the main rhythm and keep playful detail on the center
+tree. Add occasional one-object-at-a-time on/off sweeps in audience left/right
+order. Make them brisk enough for the music; use musical subdivisions if needed.
+Try the switched decorations as steady scenery. Keep my palette, hardware
+limits and live show unchanged while we review the model.
+```
+
+The brief's fields guide the agent; they are not new command-line options for
+the bundled helpers. Review the short preview before extending. A calmer spatial
+arrangement can still have quick, musical movement.
+
 ## Review and expand
 
 Review with the recording. Give timestamps in a named clock: for example,

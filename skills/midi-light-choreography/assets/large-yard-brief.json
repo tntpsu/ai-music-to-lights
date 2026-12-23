@@ -1,0 +1,18 @@
+{
+  "motion_profile": "large-yard",
+  "audience_view": "Use the supplied scene's street-facing view; confirm estimated object order",
+  "initial_preview_duration_s": 30,
+  "yard_motion": {
+    "foreground": "Rhythmic whole-object banks on the main beat or every two beats",
+    "sweeps": ["cumulative on", "cumulative off", "occasional reverse"],
+    "sweep_pacing": "Choose beats from the phrase; try a brisk pass for an energetic passage",
+    "literal_single_object_steps": true,
+    "allow_spatial_subdivisions": true,
+    "avoid": ["unrelated tiny flashes across distant objects", "slowing every gesture"]
+  },
+  "centerpiece_role": "Keep faster note detail; specify whether it joins each sweep as one gated object",
+  "switched_fixture_role": "Try steady scenery or long phrase holds; revise from fixture behavior and feedback",
+  "palette_preferences": "Supply separately; this movement profile imposes no colors",
+  "preserve_approved_sections": true,
+  "live_deployment_requested": false
+}
