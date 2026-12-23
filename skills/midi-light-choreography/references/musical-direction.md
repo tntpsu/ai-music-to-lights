@@ -156,6 +156,11 @@ realignment merely because a search returns a maximum.
 
 ## Direct attention across the scene
 
+For a spread-out yard, the optional [large-yard motion profile](large-yard-motion.md)
+adds rhythmic banks, literal whole-object sweeps and detailed-centerpiece roles.
+Choose it when relevant to the viewing geometry and brief; it is not a reason to
+slow an energetic passage or replace an accepted style automatically.
+
 For each phrase choose who leads, who answers, what supports it, and what rests.
 Vary relationships as the arrangement develops. A melody might start as a call
 across the garden, become mirrored pairs, then join an ensemble accent. A piano

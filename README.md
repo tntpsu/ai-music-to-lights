@@ -21,6 +21,9 @@ or [generate the example locally](docs/getting-started.md#try-the-offline-exampl
 
 - The [Codex skill](skills/midi-light-choreography/SKILL.md), with guidance for
   musical phrasing, recurring sections, palettes, and changing visual roles.
+- An optional [large-yard motion profile](skills/midi-light-choreography/references/large-yard-motion.md)
+  for rhythmic whole-prop groups, quicker object sweeps and playful centerpiece
+  detail across a spread-out scene.
 - A [review-and-repair skill](skills/light-show-review/SKILL.md) for timing,
   held-note handoffs, visual discontinuities, and scoped corrections.
 - Helpers for MIDI analysis, scene validation, and explicit MIDI-to-recording
